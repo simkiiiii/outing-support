@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오늘의 외출 — 개인정보처리방침</title>
+<meta name="description" content="오늘의 외출 앱 개인정보처리방침. 서버 없이 기기 안에서만 동작하며, 위치정보는 기기 안에서 격자 좌표로만 변환되어 사용됩니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Space+Grotesk:wght@500;700&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: oklch(97% 0.008 265);
+    --ink: oklch(18% 0.014 265);
+    --ink-55: oklch(18% 0.014 265 / 0.55);
+    --accent: oklch(46% 0.24 268);
+    --grid-line: oklch(18% 0.014 265 / 0.045);
+    --rule: oklch(18% 0.014 265 / 0.14);
+  }
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  body{
+    font-family:'IBM Plex Sans KR', sans-serif;
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 44px 44px;
+    color: var(--ink);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap{ max-width: 640px; margin: 0 auto; padding: 56px 24px 96px; }
+  .eyebrow{
+    font-family:'Space Mono', monospace;
+    font-size: 12px; letter-spacing: 0.18em;
+    color: var(--ink-55);
+    display:flex; justify-content:space-between; align-items:baseline;
+    margin-bottom: 12px;
+  }
+  h1{ font-size: 30px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 6px; }
+  .meta{
+    font-family:'Space Mono', monospace; font-size: 12px;
+    color: var(--ink-55); margin-bottom: 36px;
+  }
+  .summary{
+    border-left: 3px solid var(--accent);
+    background: oklch(100% 0 0 / 0.5);
+    padding: 18px 20px; margin-bottom: 40px;
+    font-size: 16px; font-weight: 500;
+  }
+  h2{
+    font-size: 18px; font-weight: 700; margin: 40px 0 12px;
+  }
+  h2 .num{
+    font-family:'Space Mono', monospace; font-size: 13px; font-weight: 400;
+    color: var(--accent); margin-right: 8px;
+  }
+  p, li{ font-size: 15px; color: oklch(18% 0.014 265 / 0.85); }
+  ul{ padding-left: 20px; margin: 8px 0; }
+  li{ margin-bottom: 6px; }
+  li::marker{ color: var(--accent); }
+  table{
+    width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px;
+  }
+  th, td{
+    text-align: left; padding: 10px 12px;
+    border-bottom: 1px solid var(--rule); vertical-align: top;
+  }
+  td:first-child{ white-space: nowrap; min-width: 6.5em; font-weight: 500; }
+  th{
+    font-family:'Space Mono', monospace; font-size: 11px;
+    letter-spacing: 0.1em; color: var(--ink-55); font-weight: 400;
+  }
+  .contact{
+    border: 1px solid var(--rule); background: oklch(100% 0 0 / 0.5);
+    padding: 20px 24px; margin-top: 16px;
+  }
+  .contact a{ color: var(--accent); text-decoration: none; font-weight: 500; }
+  .contact a:hover{ text-decoration: underline; }
+  footer{
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--rule);
+    font-family:'Space Mono', monospace; font-size: 12px; color: var(--ink-55);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap: 8px;
+  }
+  footer a{ color: var(--accent); text-decoration: none; }
+  footer a:hover{ text-decoration: underline; }
+  .note{
+    border: 1px dashed var(--rule); background: oklch(100% 0 0 / 0.4);
+    padding: 12px 16px; margin: 12px 0; font-size: 14px; color: var(--ink-55);
+  }
+  .note strong{ color: var(--ink); }
+  dl{ margin: 8px 0; }
+  dt{ font-weight: 700; font-size: 15px; margin-top: 12px; }
+  dd{ margin-left: 0; font-size: 15px; color: oklch(18% 0.014 265 / 0.85); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow"><span>PRIVACY POLICY</span><span>TODAY'S OUTING</span></div>
+  <h1>개인정보처리방침</h1>
+  <p class="meta">시행일 2026-08-16 · V 1.1</p>
+
+  <div class="summary">
+    「오늘의 외출」은 계정도, 서버도, 추적도 없습니다. 위치정보는 <strong>사용자의 기기 안에서만</strong> 처리되며 개발자에게 전송·저장되지 않습니다.
+  </div>
+
+  <h2><span class="num">01</span>개인정보 처리 원칙</h2>
+  <p>「오늘의 외출」(이하 "앱")은 이름, 이메일, 전화번호, 기기 식별자 등 <strong>개인을 식별할 수 있는 정보를 수집·저장·전송하지 않습니다.</strong> 회원가입과 로그인 절차가 없으며, 개발자가 운영하는 서버도 존재하지 않습니다.</p>
+  <p>앱이 사용하는 유일한 민감 권한은 <strong>위치</strong>이며, 그 처리 방식은 아래 02항에서 자세히 설명합니다. 위치 권한을 허용하지 않아도 앱의 모든 기능을 사용할 수 있습니다.</p>
+
+  <h2><span class="num">02</span>위치정보의 처리</h2>
+  <p>앱은 "지금 내 위치에 비나 눈이 오는지"를 보여주는 <strong>실시간 강수 상태</strong> 기능을 위해 기기의 위치를 사용합니다. 위치는 아래 원칙에 따라 처리됩니다.</p>
+
+  <table>
+    <tr><th>항목</th><th>내용</th></tr>
+    <tr><td>처리 목적</td><td>현재 위치의 실시간 강수 상태(비·눈 여부, 강수량) 표시 및 아침 브리핑 알림의 강수 문구 판단</td></tr>
+    <tr><td>사용하는 정보</td><td>기기의 <strong>대략적인 위치</strong>(iOS 위치 정확도 "낮음" 수준). 정확한 위치를 요구하지 않습니다.</td></tr>
+    <tr><td>권한 범위</td><td>"앱을 사용하는 동안"만 사용. 백그라운드 위치 추적, "항상 허용" 권한은 요청하지 않습니다.</td></tr>
+    <tr><td>처리 방식</td><td>기기 안에서 위경도를 <strong>기상청 예보 격자 좌표(약 5km 단위)</strong>로 즉시 변환합니다. 원래의 위경도 값은 앱이 저장하지 않으며, 변환이 끝나면 즉시 버려집니다.</td></tr>
+    <tr><td>외부 전송</td><td>변환된 <strong>격자 좌표만</strong> 기상청 공개 API 호출에 사용됩니다. 위경도, 기기 식별자 등 개인을 식별할 수 있는 값은 어디에도 전송되지 않으며, 개발자는 사용자의 위치를 알 수 없습니다.</td></tr>
+    <tr><td>보유 기간</td><td>위경도는 보유하지 않습니다. 마지막 조회에 사용한 격자 좌표와 관측 시각은 오프라인 표시를 위해 기기 안에만 캐시로 남고, 다음 조회 시 덮어쓰이며 앱 삭제 시 함께 삭제됩니다.</td></tr>
+    <tr><td>동의 및 철회</td><td>실시간 강수 상태를 처음 조회할 때 iOS 시스템 권한 팝업으로 동의를 받습니다. 언제든 <strong>iPhone 설정 &gt; 개인정보 보호 및 보안 &gt; 위치 서비스 &gt; 오늘의 외출</strong>에서 권한을 끌 수 있습니다.</td></tr>
+    <tr><td>거부 시</td><td>권한을 거부하거나 위치 서비스가 꺼져 있으면 사용자가 앱에서 선택한 지역의 격자 좌표를 대신 사용합니다. 기능 제한 없이 앱이 정상 동작합니다.</td></tr>
+  </table>
+
+  <div class="note">
+    <strong>정리하면</strong> — 위치는 기기 안에서 "어느 5km 격자 칸에 있는지"로만 바뀌어 날씨 조회에 쓰이고, 그 이상은 어디에도 남지 않습니다. 개발자는 사용자가 어디에 있는지 알 수 없고, 알 수 있는 구조도 갖고 있지 않습니다.
+  </div>
+
+  <h2><span class="num">03</span>기기에만 저장되는 정보</h2>
+  <p>앱의 동작을 위해 아래 정보가 <strong>사용자의 기기 안에만</strong> 저장됩니다. 이 정보는 외부로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+  <ul>
+    <li>선택한 지역 (예: 서울)</li>
+    <li>아침 브리핑 알림 사용 여부와 알림 시각</li>
+    <li>마지막으로 조회한 날씨·대기질 데이터 캐시 (오프라인 표시용)</li>
+    <li>마지막으로 조회한 실시간 강수 실황 캐시 — 강수 형태, 강수량, 관측 시각, 조회에 사용한 격자 좌표 (위경도 아님)</li>
+  </ul>
+
+  <h2><span class="num">04</span>날씨 조회 시 전송되는 정보</h2>
+  <p>날씨·대기질 정보를 가져오기 위해 앱은 대한민국 공공데이터포털(data.go.kr)의 공개 API를 호출합니다. 이때 전송되는 것은 아래가 전부이며, 개인을 식별할 수 있는 정보는 포함되지 않습니다.</p>
+  <table>
+    <tr><th>전송 항목</th><th>설명</th></tr>
+    <tr><td>격자 좌표</td><td>사용자가 선택한 지역, 또는 기기 위치를 변환한 기상청 격자값 (약 5km 단위, 행정구역 수준). 어느 쪽이든 형식은 동일하며 위경도는 전송되지 않습니다.</td></tr>
+    <tr><td>API 인증키</td><td>앱에 내장된 공공데이터포털 발급 키 (사용자와 무관)</td></tr>
+    <tr><td>조회 조건</td><td>날짜, 발표 시각 등 날씨 조회에 필요한 값</td></tr>
+  </table>
+  <p>호출 대상 서비스: 기상청 단기예보 조회서비스(단기예보·초단기실황), 한국환경공단 에어코리아, 기상청 생활기상지수 조회서비스. 이들 기관은 앱의 요청을 처리하는 공공 데이터 제공자이며, 개발자와 개인정보를 주고받는 관계가 아닙니다.</p>
+
+  <h2><span class="num">05</span>알림</h2>
+  <p>아침 브리핑 알림은 iOS의 로컬 알림 기능으로 <strong>기기 안에서만</strong> 예약·발송됩니다. 푸시 서버(APNs 원격 푸시)를 사용하지 않으며, 알림을 위해 어떤 정보도 외부로 전송되지 않습니다. 알림 권한은 사용자가 설정 화면에서 직접 켤 때만 요청됩니다.</p>
+
+  <h2><span class="num">06</span>제3자 제공 및 광고</h2>
+  <p>개발자가 보유하는 개인정보가 없으므로 제3자에게 제공하거나 처리를 위탁하는 개인정보도 없습니다. 앱에는 광고 SDK, 분석(애널리틱스) 도구, 추적 기술이 포함되어 있지 않습니다.</p>
+
+  <h2><span class="num">07</span>아동의 개인정보</h2>
+  <p>본 앱은 연령과 무관하게 개인을 식별할 수 있는 정보를 수집하지 않으며, 위치 역시 기기 안에서만 처리되므로 만 14세 미만 아동의 개인정보를 별도로 수집·보관하지 않습니다.</p>
+
+  <h2><span class="num">08</span>이용자의 권리와 행사 방법</h2>
+  <ul>
+    <li><strong>위치 권한 철회</strong>: iPhone 설정 &gt; 개인정보 보호 및 보안 &gt; 위치 서비스 &gt; 오늘의 외출 &gt; "안 함". 즉시 반영되며 앱은 선택 지역 기준으로 동작합니다.</li>
+    <li><strong>알림 권한 철회</strong>: 앱 설정 탭의 토글 또는 iPhone 설정 &gt; 알림 &gt; 오늘의 외출.</li>
+    <li><strong>기기 내 저장 정보 삭제</strong>: 앱을 삭제하면 03항의 모든 정보가 함께 삭제됩니다.</li>
+    <li><strong>열람·정정 요구</strong>: 개발자가 보유한 개인정보가 없어 열람·정정할 대상이 없으나, 관련 문의는 언제든 11항의 이메일로 받습니다.</li>
+  </ul>
+
+  <h2><span class="num">09</span>안전성 확보 조치</h2>
+  <p>개발자 서버가 없으므로 서버 측 유출 위험 자체가 없습니다. 기기 내 저장 정보는 iOS 앱 샌드박스 안에 보관되어 다른 앱이 접근할 수 없으며, 공공 API 통신은 HTTPS로 이루어집니다.</p>
+
+  <h2><span class="num">10</span>방침의 변경</h2>
+  <p>기능 추가 등으로 개인정보 처리에 변경이 생기는 경우, 시행 전에 이 페이지를 통해 변경 내용과 시행일을 공지합니다.</p>
+  <table>
+    <tr><th>버전</th><th>시행일</th><th>변경 내용</th></tr>
+    <tr><td>1.1</td><td>2026-08-16</td><td>실시간 강수 상태 기능 추가에 따라 위치정보 처리(02항), 기기 내 캐시 항목(03항), 이용자 권리(08항), 안전성 확보 조치(09항) 신설·보완</td></tr>
+    <tr><td>1.0</td><td>2026-08-16</td><td>최초 제정</td></tr>
+  </table>
+
+  <h2><span class="num">11</span>문의처</h2>
+  <div class="contact">
+    <p>개인정보 및 위치정보 관련 문의는 아래 이메일로 연락해 주세요. 보통 2~3일 안에 답변드립니다.</p>
+    <p style="margin-top:8px;"><a href="mailto:nalssioneului@gmail.com">nalssioneului@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <span>© 2026 오늘의 외출</span>
+    <a href="index.html">지원 페이지로</a>
+  </footer>
+</div>
+</body>
+</html>
